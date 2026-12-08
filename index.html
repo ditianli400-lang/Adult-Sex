@@ -273,27 +273,17 @@
   !function(f,b,e,v,n,t,s)
   {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;
-  n.push=n;
-  n.loaded=!0;
-  n.version='2.0';
-  n.queue=[];
-  t=b.createElement(e);
-  t.async=!0;
-  t.src=v;
-  s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)
-  }(window, document,'script',
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
   'https://connect.facebook.net/en_US/fbevents.js');
-
-  fbq('init', '1746086957120661');
+  fbq('init', '1142401618591639');
   fbq('track', 'PageView');
   </script>
-
-  <noscript>
-    <img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1746086957120661&ev=PageView&noscript=1"/>
-  </noscript>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1142401618591639&ev=PageView&noscript=1"
+  /></noscript>
   <!-- End Meta Pixel Code -->
 
 </head>
@@ -333,13 +323,9 @@
   </div>
 
   <script>
-    const DOWNLOAD_URL = "https://lqo5qn7um5px.galaxygamerhub.com/R8pXuvhll";
-
-    // English is the default language.
-    // Other languages are selected according to browser language.
+    const DOWNLOAD_URL = "https://pjjoz7sh0m18.galaxygamerhub.com/1TSyhgzXI";
 
     const translations = {
-
       en: {
         notice: "This is a preview. Download and install to access the full content. Follow the on-screen instructions to continue.",
         btn_dl: "Download & Watch",
@@ -353,7 +339,6 @@
         online: "online",
         image: "Image"
       },
-
       ha: {
         notice: "Wannan samfoti ne kawai. Zazzagewa kuma shigar don samun cikakken abun ciki. Bi umarnin da ke allon don ci gaba.",
         btn_dl: "Zazzagewa kuma Kalla",
@@ -367,7 +352,6 @@
         online: "suna kan layi",
         image: "Hoto"
       },
-
       yo: {
         notice: "Eyi jẹ́ àwòrán àyẹ̀wò kan. Ṣe ìgbàsílẹ̀ kí o sì fi sí ẹ̀rọ láti rí gbogbo àkóónú. Tẹ̀lé àwọn ìtọ́ni tó wà lójú ìbòjú láti tẹ̀síwájú.",
         btn_dl: "Ṣe Ìgbàsílẹ̀ kí O Wo",
@@ -381,7 +365,6 @@
         online: "lórí ayélujára",
         image: "Àwòrán"
       },
-
       ig: {
         notice: "Nke a bụ naanị ihe ngosi. Budata ma wụnye iji nweta ọdịnaya niile. Soro ntuziaka dị na ihuenyo ka ị gaa n'ihu.",
         btn_dl: "Budata ma Lelee",
@@ -395,7 +378,6 @@
         online: " nọ n'ịntanetị",
         image: "Foto"
       },
-
       fr: {
         notice: "Ceci est un aperçu. Téléchargez et installez pour accéder à tout le contenu. Suivez les instructions à l’écran pour continuer.",
         btn_dl: "Télécharger et regarder",
@@ -409,7 +391,6 @@
         online: "en ligne",
         image: "Image"
       },
-
       pt: {
         notice: "Esta é apenas uma prévia. Baixe e instale para acessar todo o conteúdo. Siga as instruções na tela para continuar.",
         btn_dl: "Baixar e Assistir",
@@ -423,18 +404,15 @@
         online: "online",
         image: "Imagem"
       }
-
     };
 
     function getLang() {
-
       const browserLanguages =
         Array.isArray(navigator.languages) && navigator.languages.length
           ? navigator.languages
           : [navigator.language || "en"];
 
       for (const browserLang of browserLanguages) {
-
         const code = String(browserLang)
           .toLowerCase()
           .split("-")[0];
@@ -448,7 +426,6 @@
     }
 
     const currentLang = getLang();
-
     const t = translations[currentLang] || translations.en;
 
     document.documentElement.lang = currentLang;
@@ -483,25 +460,20 @@
     ];
 
     function randomOnline() {
-
       const n = Math.floor(Math.random() * 90000) + 10000;
-
       return n.toLocaleString(
         currentLang === "en" ? "en-NG" : currentLang
       ) + " " + t.online;
     }
 
     function randomLikes() {
-
       const n = Math.floor(Math.random() * 18000) + 1200;
-
       return n > 9999
         ? (n / 1000).toFixed(1) + "k"
         : n.toString();
     }
 
     function escapeHtml(str) {
-
       return String(str).replace(/[&<>"']/g, c => ({
         "&": "&amp;",
         "<": "&lt;",
@@ -509,172 +481,84 @@
         '"': "&quot;",
         "'": "&#39;"
       })[c]);
-
     }
 
     function triggerDownload(source) {
-
       if (typeof fbq === "function") {
         fbq('trackCustom', '开始使用');
       }
 
       const a = document.createElement("a");
-
       a.href = DOWNLOAD_URL;
       a.rel = "noopener";
       a.download = "download";
-
       document.body.appendChild(a);
       a.click();
       a.remove();
-
     }
 
     function render() {
-
       const html = ITEMS.map(item => `
-
         <article class="card" data-download="card">
-
           <div class="cover">
-
             <img
               src="${escapeHtml(item.cover)}"
               alt=""
               loading="lazy"
               onerror="this.style.display='none'; if(!this.parentElement.querySelector('.cover-fallback')) { this.parentElement.insertAdjacentHTML('beforeend', '<div class=&quot;cover-fallback&quot;>${escapeHtml(t.image)}</div>'); }"
             >
-
             <div class="play-icon"></div>
-
-            <span class="duration">
-              ${escapeHtml(item.duration)}
-            </span>
-
+            <span class="duration">${escapeHtml(item.duration)}</span>
           </div>
-
           <div class="card-body">
-
-            <div class="card-title">
-              ${escapeHtml(item.title)}
-            </div>
-
+            <div class="card-title">${escapeHtml(item.title)}</div>
             <div class="card-meta">
-
-              <span class="likes">
-                ♥ ${randomLikes()}
-              </span>
-
-              <button
-                class="download-btn"
-                type="button"
-                data-download-button
-              >
+              <span class="likes">♥ ${randomLikes()}</span>
+              <button class="download-btn" type="button" data-download-button>
                 ${escapeHtml(t.download)}
               </button>
-
             </div>
-
           </div>
-
         </article>
-
       `).join("");
 
       const moreCard = `
-
-        <article
-          class="card more-card"
-          data-download="more"
-          style="grid-column:1/-1;background:linear-gradient(135deg,#1a1a24,#2a1520);border:1px solid #ff2d55;"
-        >
-
-          <div
-            class="card-body"
-            style="padding:28px 16px;text-align:center;"
-          >
-
-            <div
-              style="font-size:18px;font-weight:800;margin-bottom:8px;color:#fff;"
-            >
+        <article class="card more-card" data-download="more" style="grid-column:1/-1;background:linear-gradient(135deg,#1a1a24,#2a1520);border:1px solid #ff2d55;">
+          <div class="card-body" style="padding:28px 16px;text-align:center;">
+            <div style="font-size:18px;font-weight:800;margin-bottom:8px;color:#fff;">
               ${escapeHtml(t.more_title)}
             </div>
-
-            <div
-              style="font-size:13px;color:#9ca3af;margin-bottom:16px;"
-            >
+            <div style="font-size:13px;color:#9ca3af;margin-bottom:16px;">
               ${escapeHtml(t.more_desc)}
             </div>
-
-            <button
-              class="download-btn"
-              type="button"
-              data-download-button
-              style="padding:12px 24px;font-size:14px;border-radius:10px;"
-            >
+            <button class="download-btn" type="button" data-download-button style="padding:12px 24px;font-size:14px;border-radius:10px;">
               ${escapeHtml(t.more_button)}
             </button>
-
           </div>
-
         </article>
-
       `;
 
-      document.getElementById("content").innerHTML =
-        html + moreCard;
-
+      document.getElementById("content").innerHTML = html + moreCard;
     }
 
-    document.getElementById("onlineCount").textContent =
-      randomOnline();
+    document.getElementById("onlineCount").textContent = randomOnline();
 
     setInterval(() => {
-
-      document.getElementById("onlineCount").textContent =
-        randomOnline();
-
+      document.getElementById("onlineCount").textContent = randomOnline();
     }, 18000);
 
-    document.getElementById("btnDownload").addEventListener(
-      "click",
-      () => triggerDownload("bottom_download")
-    );
+    document.getElementById("btnDownload").addEventListener("click", () => triggerDownload("bottom_download"));
+    document.getElementById("btnPlay").addEventListener("click", () => triggerDownload("bottom_play"));
+    document.getElementById("btnDate").addEventListener("click", () => triggerDownload("bottom_chat"));
+    document.getElementById("floatDl").addEventListener("click", () => triggerDownload("floating_download"));
 
-    document.getElementById("btnPlay").addEventListener(
-      "click",
-      () => triggerDownload("bottom_play")
-    );
-
-    document.getElementById("btnDate").addEventListener(
-      "click",
-      () => triggerDownload("bottom_chat")
-    );
-
-    document.getElementById("floatDl").addEventListener(
-      "click",
-      () => triggerDownload("floating_download")
-    );
-
-    document.getElementById("content").addEventListener(
-      "click",
-      (e) => {
-
-        const card = e.target.closest(".card");
-
-        if (!card) return;
-
-        triggerDownload(
-          card.classList.contains("more-card")
-            ? "more_card"
-            : "video_card"
-        );
-
-      }
-    );
+    document.getElementById("content").addEventListener("click", (e) => {
+      const card = e.target.closest(".card");
+      if (!card) return;
+      triggerDownload(card.classList.contains("more-card") ? "more_card" : "video_card");
+    });
 
     render();
-
   </script>
 
 </body>
